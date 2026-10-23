@@ -8,6 +8,8 @@ from app.database import init_database
 from app.model_service import MODEL_VERSION, load_model, predict
 from app.schemas import PredictionInput, PredictionResponse
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_database()
